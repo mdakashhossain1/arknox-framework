@@ -12,6 +12,7 @@ composer create-project arknox/arknox my-app
 
 | Feature | Command / entry point | Measured result |
 | :--- | :--- | :--- |
+| Native server (routes compiled to Rust, VPS) | `php arknox build:server`, `php arknox serve --native` | 3.9x to 4.8x Laravel Rust with database sessions; 1.17x to 3.6x with cookie sessions |
 | Turbo persistent server | `php arknox serve --turbo` | 4.1x to 5.6x the throughput of Laravel 12 with database sessions |
 | Native compiler (strict PHP to x86-64) | `php arknox build:native file.php [--dll]` | 12x to 34x faster than PHP; 2.7 MB RAM vs 21 to 27 MB |
 | Traditional & AI SEO | `seo()`, `seo_meta()`, `/robots.txt`, `/sitemap.xml`, `/llms.txt` | |
